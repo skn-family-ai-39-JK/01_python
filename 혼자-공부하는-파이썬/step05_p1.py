@@ -7,6 +7,7 @@ items = input().split()
 append_value = int(input())
 insert_index, insert_value = map(int, input().split())
 remove_value = int(input())
+
 query_value = int(input())
 # 3) 목록을 바꾸고 확인 결과와 합계를 준비해 보세요.
 # TODO: 목록을 바꾸고, 포함 여부와 합계를 담으세요.
